@@ -1,0 +1,60 @@
+{
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Hardware Management System",
+   "desc": "Group project to manage orders, customer and supplier records, and to store invoices and cheques.",
+   "tags": [
+    "Java EE",
+    "MySQL"
+   ],
+   "link": ""
+  },
+  {
+   "id": "p2",
+   "title": "Online Grocery Shop",
+   "desc": "Web app where admins manage orders and customers, and shoppers browse and place orders.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "PHP",
+    "MySQL"
+   ],
+   "link": ""
+  },
+  {
+   "id": "p3",
+   "title": "School Management System",
+   "desc": "Registers students and tracks school fee payments in one place.",
+   "tags": [
+    "Visual Basic",
+    "SQL"
+   ],
+   "link": ""
+  },
+  {
+   "id": "p4",
+   "title": "Android Calculator",
+   "desc": "A mobile calculator for basic arithmetic, built in Android Studio.",
+   "tags": [
+    "Android Studio"
+   ],
+   "link": ""
+  }
+ ],
+ "research": [],
+ "documents": [
+  {
+   "id": "cv-pdf",
+   "title": "Curriculum Vitae (PDF)",
+   "desc": "My latest CV with photo, ready to print or send.",
+   "tags": [
+    "PDF"
+   ],
+   "link": "",
+   "url": "cv/Piyumi_Adhikari_CV.pdf",
+   "fn": "Piyumi_Adhikari_CV.pdf",
+   "kind": "Download CV (PDF)"
+  }
+ ]
+}

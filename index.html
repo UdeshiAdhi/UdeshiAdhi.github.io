@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Piyumi Adhikari | Software Developer &amp; Designer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+:root{--bg:#f5f7fb;--surface:#fff;--ink:#16203a;--muted:#55607a;--line:#dde3ef;--accent:#4457d6;--accent-ink:#fff;--soft:#e8ecfb;--code:#16203a;--code-ink:#dfe6ff;--hl:#ff8fa3;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1527;--surface:#171f38;--ink:#eef1fb;--muted:#a3adc9;--line:#2a3558;--accent:#8e9bff;--accent-ink:#0f1527;--soft:#1f2848;--code:#0a0f1d;--code-ink:#dfe6ff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1527;--surface:#171f38;--ink:#eef1fb;--muted:#a3adc9;--line:#2a3558;--accent:#8e9bff;--accent-ink:#0f1527;--soft:#1f2848;--code:#0a0f1d;--code-ink:#dfe6ff;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Segoe UI",sans-serif;line-height:1.15;margin:0}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+nav{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between;padding:20px 0}
+nav b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.15rem}
+nav div{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav a{color:var(--muted);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--accent)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:48px 0 72px}
+.avatar{width:132px;height:132px;border:4px solid var(--surface);box-shadow:0 0 0 3px var(--accent);border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font:800 2rem "Bricolage Grotesque",sans-serif;margin-bottom:22px;overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover}
+h1{font-size:clamp(2.4rem,6vw,3.9rem);font-weight:800;letter-spacing:-.02em}
+.role{font-size:1.25rem;color:var(--muted);margin:14px 0 24px;max-width:34ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+.btn.p{background:var(--accent);color:var(--accent-ink)}
+.btn.s{color:var(--accent)}
+.codewin{background:var(--code);color:var(--code-ink);border-radius:14px;overflow:hidden;box-shadow:0 18px 40px -18px rgba(22,32,58,.55)}
+.codewin .bar{display:flex;gap:7px;padding:12px 16px;background:rgba(255,255,255,.06)}
+.codewin .bar i{width:11px;height:11px;border-radius:50%;background:#5b668c}
+.codewin .bar i:first-child{background:var(--hl)}
+.codewin pre{margin:0;padding:18px 20px 22px;overflow-x:auto;font:.95rem/1.7 ui-monospace,Menlo,Consolas,monospace}
+.k{color:#9fb0ff}.s2{color:#ffc2cd}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:26px}
+.about{max-width:68ch;font-size:1.15rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{font-size:1.2rem;margin-bottom:8px}
+.card p{margin:0 0 14px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tags li{background:var(--soft);color:var(--ink);padding:3px 11px;border-radius:99px;font-size:.92rem;font-weight:600}
+.skills h3{font-size:1rem;color:var(--muted);margin-bottom:10px;font-weight:500}
+.tl{list-style:none;margin:0;padding:0 0 0 22px;border-left:3px solid var(--accent)}
+.tl li{position:relative;padding:0 0 30px 18px}
+.tl li::before{content:"";position:absolute;left:-33px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.tl h3{font-size:1.15rem}
+.tl .meta{color:var(--muted);margin:2px 0 8px}
+.tl ul{margin:0;padding-left:20px}
+.reports{border:2px dashed var(--line);border-radius:14px;padding:26px;color:var(--muted)}
+.contact a.big{font:700 clamp(1.3rem,4vw,2rem) "Bricolage Grotesque",sans-serif;word-break:break-all}
+.contact ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:6px}
+footer{padding:28px 0 40px;color:var(--muted);border-top:1px solid var(--line)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:24px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.card .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.card .links a{font-weight:600}.empty{color:var(--muted);border:2px dashed var(--line);border-radius:14px;padding:22px;margin:0;grid-column:1/-1}
+.thumb{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;border-radius:10px;margin-bottom:12px;border:1px solid var(--line)}.admbar{background:var(--soft);border-radius:10px;padding:10px 14px;margin:0 0 8px;font-weight:600}
+.abtn{font:600 .95rem "Source Sans 3",sans-serif;background:var(--accent);color:var(--accent-ink);border:0;border-radius:8px;padding:6px 14px;margin-left:14px;cursor:pointer;vertical-align:middle}
+.abtn.d{background:transparent;color:var(--muted);border:1px solid var(--line);margin:12px 0 0}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);width:min(520px,92vw);padding:22px}
+dialog label{display:block;font-weight:600;margin:12px 0 4px}
+dialog input,dialog textarea{width:100%;font:inherit;padding:9px 11px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+dialog .row{display:flex;gap:10px;margin-top:18px;align-items:center;flex-wrap:wrap}
+.cvprev{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:20px}.cvprev img{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;box-shadow:0 14px 30px -18px rgba(22,32,58,.5);background:#fff}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Main"><b>Piyumi Adhikari</b>
+<div><a href="#about">About</a><a href="#cv">CV</a><a href="#projects">Projects</a><a href="#designs">Logo design</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#research">Research</a><a href="#documents">Documents</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+<div>
+<div class="avatar"><img src="assets/photo.jpg" alt="Portrait of Piyumi Udeshika Adhikari" width="360" height="360"></div>
+<h1>Piyumi Udeshika Adhikari</h1>
+<p class="role">Software developer and designer. I build management systems and web apps that people can actually use.</p>
+<div class="btns"><a class="btn p" href="#projects">See my projects</a><a class="btn s" href="#contact">Get in touch</a><a class="btn s" href="#cv">View and download CV</a></div>
+</div>
+<div class="codewin" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div>
+<pre><span class="k">const</span> piyumi = {
+  <span class="k">role</span>: <span class="s2">"Software Developer"</span>,
+  <span class="k">studying</span>: <span class="s2">"BSc Business IS"</span>,
+  <span class="k">code</span>: [<span class="s2">"Java"</span>, <span class="s2">"PHP"</span>, <span class="s2">"VB"</span>, <span class="s2">"C++"</span>],
+  <span class="k">web</span>: [<span class="s2">"HTML"</span>, <span class="s2">"CSS"</span>, <span class="s2">"JS"</span>],
+  <span class="k">design</span>: [<span class="s2">"Figma"</span>, <span class="s2">"Photoshop"</span>],
+  <span class="k">openToWork</span>: <span class="k">true</span>
+};</pre></div>
+</header>
+
+<section id="about"><h2>About me</h2>
+<p class="about">I’m a motivated IT graduate who loves learning, taking on challenges and sharpening my skills. I hold a Higher National Diploma in Information Technology and a Diploma in Cyber Security &amp; Ethical Hacking, and I’m now completing a BSc in Business Information Systems at ICBT Campus. I’m looking for a junior developer or IT role, or freelance projects, where I can build useful software and keep growing.</p></section>
+
+<section id="cv"><h2>My CV</h2><p class="about" style="margin:0">Preview my CV below, or download it as a PDF.</p><div class="btns" style="margin-top:16px"><a class="btn p" href="cv/Piyumi_Adhikari_CV.pdf" download="Piyumi_Adhikari_CV.pdf">Download CV (PDF)</a></div><div class="cvprev"><img src="cv/page-1.jpg" alt="CV of Piyumi Udeshika Adhikari, page 1" loading="lazy"><img src="cv/page-2.jpg" alt="CV of Piyumi Udeshika Adhikari, page 2" loading="lazy"></div></section><section id="projects"><h2>Projects</h2><div class="grid" id="list-projects" data-list></div></section>
+
+<section id="skills" class="skills"><h2>Skills</h2>
+<div class="grid">
+<div class="card"><h3>Programming</h3><ul class="tags"><li>Java</li><li>Java EE</li><li>Visual Basic</li><li>PHP (CodeIgniter)</li><li>C++</li></ul></div>
+<div class="card"><h3>Web and database</h3><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li><li>MySQL</li><li>SQL</li></ul></div>
+<div class="card"><h3>Tools and platforms</h3><ul class="tags"><li>NetBeans</li><li>VS Code</li><li>GitHub</li><li>Windows</li><li>Linux</li></ul></div>
+<div class="card"><h3>Design</h3><ul class="tags"><li>Figma</li><li>Adobe Photoshop</li><li>Canva</li></ul></div>
+<div class="card"><h3>Working style</h3><ul class="tags"><li>Communication</li><li>Teamwork</li><li>Problem-solving</li><li>Time management</li><li>Attention to detail</li><li>Project management</li></ul></div>
+</div></section>
+
+<section id="experience"><h2>Experience</h2>
+<ul class="tl">
+<li><h3>Intern Software Development Engineer</h3><p class="meta">eRav Technologies, Negombo · Dec 2023 – Jun 2024</p><ul><li>Supported the team in building and maintaining software applications.</li><li>Worked with PHP (CodeIgniter) and MySQL, and used GitHub for version control.</li></ul></li>
+<li><h3>IT Technician (Intern)</h3><p class="meta">North Western Provincial Council, Kurunegala · Sep 2019 – Mar 2020</p><ul><li>Provided hardware and software support and troubleshooting for office staff.</li></ul></li>
+</ul></section>
+
+<section id="education"><h2>Education</h2>
+<ul class="tl">
+<li><h3>BSc in Business Information Systems (Top-up)</h3><p class="meta">ICBT Campus | Cardiff University · In progress</p></li>
+<li><h3>Higher National Diploma in Information Technology</h3><p class="meta">SLIATE, Advanced Technological Institute, Gampaha · Aug 2021 – Jun 2024</p></li>
+<li><h3>Diploma in Cyber Security &amp; Ethical Hacking</h3><p class="meta">SITC Campus · Nov 2022 – Jul 2023</p></li>
+<li><h3>ICT Technician Course (NVQ Level 4)</h3><p class="meta">NAITA, Kurunegala · Mar 2019 – Mar 2020</p></li>
+</ul></section>
+
+<section id="designs"><h2>Logo design</h2><div class="grid" id="list-designs" data-list></div></section><section id="research"><h2>Research</h2><div class="grid" id="list-research" data-list></div></section><section id="documents"><h2>Documents and CV</h2><div class="grid" id="list-documents" data-list></div></section>
+
+<section id="contact" class="contact"><h2>Let’s work together</h2>
+<p>Open to junior developer roles, internships and freelance projects.</p>
+<a class="big" href="mailto:udheshikaadhikari123@gmail.com">udheshikaadhikari123@gmail.com</a>
+<ul><li>Phone: <a href="tel:0717893590">071 789 3590</a> / <a href="tel:0722413270">072 241 3270</a></li>
+<li>LinkedIn: <a href="https://www.linkedin.com/in/udeshika-adhikari-670b19291">linkedin.com/in/udeshika-adhikari-670b19291</a></li>
+<li>GitHub: <a href="https://github.com/UdeshiAdhi/piyumi-adhikari">github.com/UdeshiAdhi/piyumi-adhikari</a></li><li>Based in Nittambuwa, Sri Lanka</li></ul></section>
+
+<footer>© 2026 Piyumi Udeshika Adhikari <button class="abtn d" id="admin-open" style="margin:0 0 0 14px">Admin</button></footer>
+</div>
+<script type="application/json" id="data">{"projects": [{"id": "p1", "title": "Hardware Management System", "desc": "Group project to manage orders, customer and supplier records, and to store invoices and cheques.", "tags": ["Java EE", "MySQL"], "link": ""}, {"id": "p2", "title": "Online Grocery Shop", "desc": "Web app where admins manage orders and customers, and shoppers browse and place orders.", "tags": ["HTML", "CSS", "PHP", "MySQL"], "link": ""}, {"id": "p3", "title": "School Management System", "desc": "Registers students and tracks school fee payments in one place.", "tags": ["Visual Basic", "SQL"], "link": ""}, {"id": "p4", "title": "Android Calculator", "desc": "A mobile calculator for basic arithmetic, built in Android Studio.", "tags": ["Android Studio"], "link": ""}], "research": [], "documents": [{"id": "cv-pdf", "title": "Curriculum Vitae (PDF)", "desc": "My latest CV with photo, ready to print or send.", "tags": ["PDF"], "link": "", "url": "cv/Piyumi_Adhikari_CV.pdf", "fn": "Piyumi_Adhikari_CV.pdf", "kind": "Download CV (PDF)"}]}</script>
+<script>
+(function(){
+var OWNER='UdeshiAdhi',REPO='UdeshiAdhi.github.io',BR='main',API='https://api.github.com/repos/'+OWNER+'/'+REPO+'/contents/';
+var S=JSON.parse(document.getElementById('data').textContent),tok=null,edit=false,bar=null;
+var EMPTY={projects:'Projects will be listed here.',research:'Research papers will be listed here.',documents:'Documents will be listed here.'};
+var NAMES={projects:'project',research:'research item',documents:'document'};
+function ok(u){return typeof u==='string'&&(u.indexOf('https://')===0||/^(uploads|cv)\/[\w.\-]+$/.test(u))?u:''}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+function render(){Object.keys(EMPTY).forEach(function(k){
+ var box=document.getElementById('list-'+k);box.textContent='';var items=S[k]||[];
+ if(!items.length)box.appendChild(el('p','empty',EMPTY[k]));
+ items.forEach(function(it){var c=el('article','card');c.appendChild(el('h3','',it.title));
+  if(it.desc)c.appendChild(el('p','',it.desc));
+  if(it.tags&&it.tags.length){var u=el('ul','tags');it.tags.forEach(function(t){u.appendChild(el('li','',t))});c.appendChild(u)}
+  var l=el('div','links'),h=ok(it.url),w=ok(it.link);
+  if(h){var a=el('a','',it.kind||'Open / download');a.href=h;a.target='_blank';a.rel='noopener';if(it.id.indexOf('cv-')===0)a.setAttribute('download',it.fn||'');l.appendChild(a)}
+  if(w){var b=el('a','','View online');b.href=w;b.target='_blank';b.rel='noopener';l.appendChild(b)}
+  if(l.children.length)c.appendChild(l);
+  if(edit){var d=el('button','abtn d','Delete');d.onclick=async function(){if(d.textContent==='Delete'){d.textContent='Tap again to confirm';return}
+   var old=S[k];S[k]=old.filter(function(x){return x.id!==it.id});
+   try{await saveData('Remove '+it.title);note('Removed. The live site updates in about a minute.')}catch(e){S[k]=old;note('Could not delete: '+e.message)}render()};c.appendChild(d)}
+  box.appendChild(c)})})}
+function note(t){if(bar)bar.firstChild.textContent=t}
+function hdr(){return {'Authorization':'Bearer '+tok,'Accept':'application/vnd.github+json'}}
+function b64(x){return btoa(unescape(encodeURIComponent(x)))}
+function fileB64(f){return new Promise(function(res,rej){var r=new FileReader();r.onload=function(){res(String(r.result).split(',')[1])};r.onerror=rej;r.readAsDataURL(f)})}
+async function put(path,content,msg){var sha,g=await fetch(API+path+'?ref='+BR+'&t='+Date.now(),{headers:hdr()});
+ if(g.ok)sha=(await g.json()).sha;var body={message:msg,content:content,branch:BR};if(sha)body.sha=sha;
+ var r=await fetch(API+path,{method:'PUT',headers:Object.assign({'Content-Type':'application/json'},hdr()),body:JSON.stringify(body)});
+ if(!r.ok){var e={};try{e=await r.json()}catch(x){}throw new Error(e.message||('GitHub error '+r.status))}}
+function saveData(msg){return put('data.json',b64(JSON.stringify(S,null,1)),msg)}
+function openForm(k){var d=el('dialog');
+ d.innerHTML='<h3>Add '+NAMES[k]+'</h3><label>Title</label><input id="f-t"><label>Short description</label><textarea id="f-d" rows="3"></textarea><label>Tags (comma separated)</label><input id="f-g"><label>Link (https://…, optional)</label><input id="f-l"><label>Upload a file (PDF, Word, image, up to 20 MB; optional)</label><input id="f-f" type="file"><div class="row"><button class="abtn" id="f-s" style="margin:0">Save and publish</button><button class="abtn d" id="f-c" style="margin:0">Cancel</button><span id="f-m"></span></div>';
+ document.body.appendChild(d);d.showModal();
+ d.querySelector('#f-c').onclick=function(){d.close();d.remove()};
+ d.querySelector('#f-s').onclick=async function(){var m=d.querySelector('#f-m'),t=d.querySelector('#f-t').value.trim();
+  if(!t){m.textContent='Enter a title.';return}
+  var it={id:Date.now().toString(36),title:t,desc:d.querySelector('#f-d').value.trim(),link:d.querySelector('#f-l').value.trim(),
+   tags:d.querySelector('#f-g').value.split(',').map(function(x){return x.trim()}).filter(Boolean)};
+  if(it.link&&it.link.indexOf('https://')!==0){m.textContent='Link must start with https://';return}
+  var f=d.querySelector('#f-f').files[0];if(f&&f.size>20*1024*1024){m.textContent='File is over 20 MB.';return}
+  m.textContent='Saving…';
+  try{if(f){var nm=it.id+'-'+f.name.replace(/[^A-Za-z0-9._-]/g,'_');await put('uploads/'+nm,await fileB64(f),'Upload '+f.name);it.url='uploads/'+nm;it.fn=f.name;it.kind='Open / download'}
+   S[k].unshift(it);await saveData('Add '+t);d.close();d.remove();render();note('Saved. The live site updates in about a minute.')}
+  catch(e){if(S[k][0]===it)S[k].shift();m.textContent='Could not save: '+e.message}}}
+function mount(){edit=true;bar=el('div','admbar','');bar.appendChild(el('span','','Admin mode: use the Add buttons to publish new items.'));
+ var o=el('button','abtn d','Log out');o.style.margin='0 0 0 14px';o.onclick=function(){try{localStorage.removeItem('pt')}catch(e){}location.reload()};bar.appendChild(o);
+ document.body.insertBefore(bar,document.body.firstChild);
+ Object.keys(NAMES).forEach(function(k){var a=el('button','abtn','+ Add');a.onclick=function(){openForm(k)};document.querySelector('#'+k+' h2').appendChild(a)});render()}
+async function verify(t){tok=t;var r=await fetch('https://api.github.com/repos/'+OWNER+'/'+REPO,{headers:hdr()});
+ if(!r.ok)throw new Error('Token not accepted for '+OWNER+'/'+REPO);var j=await r.json();if(!(j.permissions&&j.permissions.push))throw new Error('Token needs Contents: read and write');}
+function login(){var d=el('dialog');
+ d.innerHTML='<h3>Admin login</h3><p>Paste your GitHub fine-grained token (Contents: read and write, for this repository only). It stays in this browser.</p><label>Token</label><input id="k" type="password" autocomplete="off"><label style="font-weight:400"><input id="rm" type="checkbox" style="width:auto"> Remember on this device</label><div class="row"><button class="abtn" id="ok" style="margin:0">Log in</button><button class="abtn d" id="no" style="margin:0">Cancel</button><span id="m"></span></div>';
+ document.body.appendChild(d);d.showModal();d.querySelector('#no').onclick=function(){d.close();d.remove()};
+ d.querySelector('#ok').onclick=async function(){var m=d.querySelector('#m'),t=d.querySelector('#k').value.trim();m.textContent='Checking…';
+  try{await verify(t);if(d.querySelector('#rm').checked){try{localStorage.setItem('pt',t)}catch(e){}}d.close();d.remove();mount()}catch(e){tok=null;m.textContent=e.message}}}
+document.getElementById('admin-open').onclick=function(){if(!edit)login()};
+render();
+fetch('data.json?v='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){if(d&&d.projects){S=d;render()}}).catch(function(){});
+try{var st=localStorage.getItem('pt');if(st)verify(st).then(mount).catch(function(){tok=null})}catch(e){}
+})();
+</script>
+</body>
+</html>
